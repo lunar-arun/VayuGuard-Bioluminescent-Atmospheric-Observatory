@@ -6,7 +6,7 @@
 
 ## Key Features
 
-### 1. Full-Bleed Interactive Particle Physics Canvas (`#atmos-canvas`)
+### 1. Full-Bleed Interactive Particle Physics Canvas (`atmos-canvas`)
 - **Dynamic Air-State Simulation:** Swirling crimson/amber PM2.5 hazard motes visibly transform into luminous emerald and cyan oxygen streams as you activate low-emission habits and indoor air hacks.
 - **Cursor Atmospheric Ionizer:** Moving your mouse or touch pointer across the screen generates an ionizing wake that disperses smog particles into glowing cyan oxygen trails.
 
